@@ -1,6 +1,7 @@
 # FAQs - Module 2
 
 * [Why do I get a "undefined method 'highest_wf_words'" message?](#q-why-do-i-get-a-undefined-method-highest_wf_words-message)
+* [A visual guide to assignment #2](https://github.com/jhu-ep-coursera/fullstack-course1-module2/wiki/A-visual-guide-to-assignment-%232)
 
 ## Calculate Maximum Word Frequency
 

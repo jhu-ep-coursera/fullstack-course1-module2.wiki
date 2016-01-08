@@ -1,10 +1,10 @@
 # FAQs - Module 2
 
-* [Why do I get a "undefined method 'highest_wf_words' message?](#q-why-do-i-get-a-undefined-method-highest_wf_words-message)
+* [Why do I get a "undefined method 'highest_wf_words'" message?](#q-why-do-i-get-a-undefined-method-highest_wf_words-message)
 
 ## Calculate Maximum Word Frequency
 
-#### Q: Why do I get a "undefined method 'highest_wf_words' message?
+#### Q: Why do I get a "undefined method 'highest_wf_words'" message?
 **A:** The error:
 
 ```

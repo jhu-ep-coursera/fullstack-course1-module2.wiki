@@ -10,4 +10,4 @@ Line Number | Line Content                                                 | Mos
 1. **highest_wf_count** => "Maximum Count of Repeated Words"
 2. **highest_wf_words** => "Most Repeated Words"
 3. **highest_count_across_lines** => the highest number among "Maximum Count of Repeated Words"
-4. **highest_count_words_across_lines** => an array of LineAnalyzer objects that have **highest_wf_count** attribute equal to **highest_count_across_lines** (see the [explanation about `highest_count_words_across_lines](https://github.com/jhu-ep-coursera/fullstack-course1-module2/wiki#q-why-do-i-get-a-nomethoderror-highest_wf_words)
+4. **highest_count_words_across_lines** => an array of LineAnalyzer objects that have **highest_wf_count** attribute equal to **highest_count_across_lines** (see the [explanation](https://github.com/jhu-ep-coursera/fullstack-course1-module2/wiki#q-why-do-i-get-a-nomethoderror-highest_wf_words)

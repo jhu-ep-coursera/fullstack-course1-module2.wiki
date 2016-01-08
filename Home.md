@@ -1,6 +1,6 @@
 # FAQs - Module 2
 
-* [Why do I get a 'NoMethodError' `highest_wf_words`?](#q-why-do-i-get-a-nomethoderror-highestwfwords)
+* [Why do I get a 'NoMethodError' `highest_wf_words`?](#q-why-do-i-get-a-nomethoderror-highest_wf_words)
 
 ## Calculate Maximum Word Frequency
 

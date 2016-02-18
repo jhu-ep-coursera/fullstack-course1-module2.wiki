@@ -5,7 +5,7 @@ Line Number | Line Content                                                 | Wor
      3      | Will it work maybe it will work do you think it will it will | "it", "will" *                 |               4                
 
 
-* **Line 3** => **"will"** repeats 4 times, because all words should be all lower case (the first "Will" becomes "will"); and **"work"** appears only two times, so it is not between the most repeated words.
+* **Line 3** => **"will"** is repeated 4 times, because case sensitivity doesn't matter for the word count (the first "Will" becomes "will"); and **"work"** appears only two times, so it is not among the most repeated words.
 
 
 1. **highest_wf_count** => "Maximum Count of Words"

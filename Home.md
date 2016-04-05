@@ -1,7 +1,13 @@
 # FAQs - Module 2
 
+## Calculate Word Frequency
+
 * [Why do I get a "undefined method 'highest_wf_words'" message?](#q-why-do-i-get-a-undefined-method-highest_wf_words-message)
 * [A visual guide to assignment #2](https://github.com/jhu-ep-coursera/fullstack-course1-module2/wiki/A-visual-guide-to-assignment-%232)
+
+## Practice Assignment - Collections
+
+* [How to pass the test that expects 'array to contain 3 lines'?](#q-how-to-pass-the-test-that-expects-array-to-contain-3-lines)
 
 ## Calculate Maximum Word Frequency
 
@@ -50,4 +56,10 @@ The explanation:
     ```
     ["one", "two", "three", "four", "five", "six"]
     ```
+***
+
+## Practice Assignment - Collections
+
+#### Q: How to pass the test that expects 'array to contain 3 lines'?
+**A:** The first test expects to find 3 printed lines when it runs the file module2_lesson2_formative.rb. In order to pass the test, do not delete anything from the [original file](https://github.com/jhu-ep-coursera/fullstack-course1-module2/blob/master/Assignments/Lesson02-Assignment01-Collections/student-start/module2_lesson2_formative.rb). Just add you solution to the end of this file.
 

@@ -61,5 +61,5 @@ The explanation:
 ## Practice Assignment - Collections
 
 #### Q: How to pass the test that expects 'array to contain 3 lines'?
-**A:** The first test expects to find 3 printed lines when it runs the file module2_lesson2_formative.rb. In order to pass the test, do not delete anything from the [original file](https://github.com/jhu-ep-coursera/fullstack-course1-module2/blob/master/Assignments/Lesson02-Assignment01-Collections/student-start/module2_lesson2_formative.rb). Just add you solution to the end of this file.
+**A:** The first test expects to find 3 printed lines when it runs the file `module2_lesson2_formative.rb`. In order to pass the test, do not delete anything from the [original file](https://github.com/jhu-ep-coursera/fullstack-course1-module2/blob/master/Assignments/Lesson02-Assignment01-Collections/student-start/module2_lesson2_formative.rb). Just add your solution to the end of this file.
 

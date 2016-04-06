@@ -7,7 +7,7 @@
 
 ## Practice Assignment - Collections
 
-* [How to pass the test that expects 'array to contain 3 lines'?](#q-how-to-pass-the-test-that-expects-array-to-contain-3-lines)
+* [How to pass the test that expects 'array to contain 3 lines'?](#q-how-to-pass-the-test-that-expects-array-to-contain-3- lines)
 
 ## Calculate Maximum Word Frequency
 

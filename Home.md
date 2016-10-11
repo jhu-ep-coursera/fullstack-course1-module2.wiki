@@ -63,3 +63,37 @@ The explanation:
 #### Q: How to pass the test that expects array to contain 3 lines?
 **A:** The first test expects to find 3 printed lines when it runs the file `module2_lesson2_formative.rb`. In order to pass the test, do not delete anything from the [original file](https://github.com/jhu-ep-coursera/fullstack-course1-module2/blob/master/Assignments/Lesson02-Assignment01-Collections/student-start/module2_lesson2_formative.rb). Just add your solution to the end of this file.
 
+## Flow of Control
+
+#### Q: I'm having trouble understanding the following problem given in the Flow of Control lecture:
+    times_2 = 2
+    times_2 *= 2 while times_2 < 100 
+    puts times_2 #=>?
+**A:** 
+The best way to solve any problem is to break it up into smaller pieces. So we have essentially these three lines: 
+
+    times_2 = 2
+    times_2 *= 2 while times_2 < 100
+    puts times_2
+
+On line 1, we simply declare a variable of times_2 and assign it a value of 2.
+
+On line 2, we have two pieces:
+
+First one is times_2 *= 2.
+
+This statement essentially is the short form for the following:
+
+    times_2 = times_2 * 2
+
+So what we're doing here is taking times_2 and multiplying that by 2.
+
+Next, we have the while modifier and the condition that follows, which is:
+
+    times_2 < 100
+
+You can read more about the while modifier here. https://www.tutorialspoint.com/ruby/ruby_loops.htm
+
+Essentially, when the 2nd line is executed, it first runs times_2 *= 2. Next, when it sees the while modifier, it checks to see if the condition is met. If the condition is met, then it repeats the first part of the statement which is times_2 *= 2. If the condition is not met, then it will move to the next line of code.
+
+With this info, try to figure out the expected output!

@@ -13,7 +13,7 @@
 * [How to download a single folder from github repo?] (#q-how-to-download-a-single-folder-from-github-repo)
 
 ## Flow of Control
-* [I'm having trouble understanding the following problem given in the Flow of Control lecture] (#q-i'm-having-trouble-understanding-the-following-problem-given-in-the-flow-of-control-lecture)
+* [I'm having trouble understanding the following problem given in the Flow of Control lecture] (#q-I'm-having-trouble-understanding-the-following-problem-given-in-the-flow-of-control-lecture)
 
 ## Calculate Maximum Word Frequency
 

@@ -13,7 +13,7 @@
 * [How to download a single folder from github repo?] (#q-how-to-download-a-single-folder-from-github-repo)
 
 ## Flow of Control
-* [I'm having trouble understanding the following problem given in the Flow of Control lecture] (#q-I'm-having-trouble-understanding-the-following-problem-given-in-the-flow-of-control-lecture)
+* [I'm having trouble understanding the following problem given in the Flow of Control lecture] (#q-i-am-having-trouble-understanding-the-following-problem-given-in-the-flow-of-control-lecture)
 
 ## Calculate Maximum Word Frequency
 
@@ -81,7 +81,7 @@ The explanation:
 
 ## Flow of Control
 
-#### Q: I'm having trouble understanding the following problem given in the Flow of Control lecture:
+#### Q: I am having trouble understanding the following problem given in the Flow of Control lecture
     times_2 = 2
     times_2 *= 2 while times_2 < 100 
     puts times_2 #=>?

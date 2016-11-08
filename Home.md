@@ -9,6 +9,9 @@
 
 * [How to pass the test that expects 'array to contain 3 lines'?](#q-how-to-pass-the-test-that-expects-array-to-contain-3-lines)
 
+## Github Repository for Module 2
+* [How to download a single folder from github repo?] (#q-how-to-download-a-single-folder-from-github-repo)
+
 ## Calculate Maximum Word Frequency
 
 #### Q: Why do I get a "undefined method 'highest_wf_words'" message?
